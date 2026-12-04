@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-12-04",
-      "codified-date": "2026-10-01",
+      "codified-date": "2026-10-05",
       "platform": {
         "reproducible": "true",
         "version": "2.24.1"
@@ -14,7 +14,7 @@
           "name": "baltimore-legref/law-xml"
         },
         {
-          "commit": "ed35319030175f1c0979e5143769813b53b0cd7f",
+          "commit": "306430b5617c4753402e417c42bd099c1f542209",
           "name": "baltimore-legref/law-xml-codified"
         }
       ],
